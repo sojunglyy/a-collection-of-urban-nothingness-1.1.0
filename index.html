@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/addons/p5.sound.min.js"></script>
+    <link rel="stylesheet" href="/src/main.css" />
+    <title>A Collection of Urban Nothingness</title>
+  </head>
+
+  <body>
+    <!-- voice mail -->
+    <div class="voice-mail">
+      <audio
+        id="voice"
+        src="/media/poem/daydreaming_trash_poem.mp3"
+        loop="loop"
+      ></audio>
+      <div class="buttons">
+        <button id="voice-mail-btn">voice mail</button>
+        <button id="portal-btn">
+          <a href="./src/map.html">Let's take a walk</a>
+        </button>
+      </div>
+      <img
+        id="text-thumbnail"
+        src="/media/poem/text.jpg"
+        alt="text of the voice mail"
+      />
+      <img id="text" class="hidden" src="/media/poem/text.jpg" alt="letter" />
+    </div>
+
+    <!-- audio play buttons -->
+    <div class="audio-container"></div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

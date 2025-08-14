@@ -1,0 +1,20 @@
+{
+  "name": "a-collection-of-urban-nothingness",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^7.0.4"
+  },
+  "dependencies": {
+    "@googlemaps/js-api-loader": "^1.16.10",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "p5": "^2.0.4"
+  }
+}

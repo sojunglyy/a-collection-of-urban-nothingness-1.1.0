@@ -1,0 +1,94 @@
+:root {
+  --background-color: black;
+  --button-color: whitesmoke;
+  --button-border-color: grey;
+  --button-font-color: black;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  overflow-y: scroll;
+  font-size: 16px;
+}
+
+body {
+  background: var(--background-color);
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.voice-mail {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.buttons {
+  margin: 2rem 0;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.buttons button {
+  border-radius: 5px;
+  font-size: 1.2rem;
+  background: var(--button-color);
+  border: 1px solid var(--button-border-color);
+}
+
+#voice-mail-btn {
+  width: 6em;
+  height: 2em;
+  margin-left: 2rem;
+  color: var(--button-font-color);
+  cursor: pointer;
+}
+
+#portal-btn {
+  margin-right: 2rem;
+}
+
+#portal-btn > a {
+  display: inline-block;
+  padding: 0.3em 0.5em;
+  text-decoration: none;
+  color: var(--button-font-color);
+}
+
+#text-thumbnail {
+  margin-bottom: 1rem;
+  width: 60%;
+  transform: rotateX(75deg) rotateZ(32deg);
+  cursor: pointer;
+}
+
+#text {
+  max-width: 90%;
+  margin-bottom: 10rem;
+}
+
+.hidden {
+  display: none;
+}
+
+.audio-container {
+  position: static;
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
